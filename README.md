@@ -48,6 +48,10 @@ Verified against fry 4.7.0.
 Found a rule that is wrong or missing? Open an issue or merge request with a
 minimal `.fat` snippet that shows the behavior and the `fry --version` you ran.
 
+The main repository is [gitlab.com/fatscript/skill](https://gitlab.com/fatscript/skill).
+The [GitHub copy](https://github.com/antonioprates/fatscript-skill) is a
+read-only mirror: please open issues and merge requests on GitLab.
+
 ## License
 
 [MIT](LICENSE) © 2026 Antonio Prates
