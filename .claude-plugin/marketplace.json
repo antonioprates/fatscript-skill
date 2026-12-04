@@ -1,0 +1,12 @@
+{
+  "name": "fatscript",
+  "description": "FatScript tooling for Claude Code",
+  "owner": { "name": "Antonio Prates", "url": "https://fatscript.org" },
+  "plugins": [
+    {
+      "name": "fatscript",
+      "source": "./fatscript",
+      "description": "Write, review and debug FatScript code for the fry interpreter"
+    }
+  ]
+}

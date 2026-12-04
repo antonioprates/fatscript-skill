@@ -1,0 +1,10 @@
+{
+  "name": "fatscript",
+  "version": "1.0.0",
+  "description": "Write, review and debug FatScript code for the fry interpreter: syntax, stdlib, FFI, conventions and non-obvious semantics",
+  "author": { "name": "Antonio Prates", "url": "https://fatscript.org" },
+  "homepage": "https://fatscript.org",
+  "repository": "https://gitlab.com/fatscript/skill",
+  "license": "MIT",
+  "keywords": ["fatscript", "fry", "programming-language"]
+}
