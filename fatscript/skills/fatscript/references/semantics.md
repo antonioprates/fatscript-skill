@@ -142,7 +142,10 @@ position (a REPL line, a branch) `{}` is an empty block → null.
 - Append: `list += [ item ]` or `list[list.size] = item`. Single-index out of
   bounds raises IndexError; out-of-bounds ranges return empty.
 - Arithmetic is not allowed in a range bound: `t(..<t.size - 1)` and
-  `0..n - 1` misparse. Bind first: `last = t.size - 2; t(0..last)`.
+  `0..n - 1` misparse. Offsets from the end need none: negative bounds
+  count from the end, so `t(..<-1)` drops the last item or char and
+  `t(..-2)` is the same. Bind first only for other computed bounds:
+  `last = t.size - 3; t(0..last)`.
 - Interpolating a List prints `List`, a Scope `Scope`: `.join(', ')` for
   display.
 - "can't resolve scope of 'x'" on member access usually means the

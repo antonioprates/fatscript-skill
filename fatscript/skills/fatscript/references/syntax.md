@@ -95,6 +95,7 @@ list(0)      # 'apple' (read-only call access); list[0] read/write
 list(-1)     # 'pear' (negatives index from end)
 list(1..-1)  # [ 'pizza', 'pear' ]  ranges: OOB returns [] (no error)
 list(..1)    # open-ended start/end allowed
+list(..<-1)  # all but the last (pop; [] on an empty list), list(1..) all but the first
 ```
 
 Single-index OOB access errors. `+` concatenates, `-` removes elements present in the other operand, `~ list += [ v ]` fast append (also auto-initializes an undeclared entry). Nested lists: `matrix(1)(0)`.

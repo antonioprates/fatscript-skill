@@ -1,6 +1,6 @@
 {
   "name": "fatscript",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Write, review and debug FatScript code for the fry interpreter: syntax, stdlib, FFI, conventions and non-obvious semantics",
   "author": { "name": "Antonio Prates", "url": "https://fatscript.org" },
   "homepage": "https://fatscript.org",
